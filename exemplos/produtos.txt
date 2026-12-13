@@ -1,0 +1,3 @@
+Fone Bluetooth|https://loja-exemplo.test/produto/fone-bluetooth|150
+Teclado mecânico|https://loja-exemplo.test/produto/teclado-mecanico|250
+Monitor 24 polegadas|https://loja-exemplo.test/produto/monitor-24|850
